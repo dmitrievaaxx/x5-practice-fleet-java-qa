@@ -1,0 +1,6 @@
+plugins { id 'java' }
+tasks.register('bootJar', Jar) {
+    archiveFileName = 'health.jar'
+    from sourceSets.main.output
+    manifest { attributes 'Main-Class': 'Health' }
+}
